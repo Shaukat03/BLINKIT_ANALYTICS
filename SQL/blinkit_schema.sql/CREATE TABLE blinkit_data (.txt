@@ -1,0 +1,23 @@
+CREATE TABLE blinkit_data (
+    
+    id                        SERIAL PRIMARY KEY,
+
+    -- Item Details
+    Item_Identifier           VARCHAR(20),
+    Item_Type                 VARCHAR(50),
+    Item_Fat_Content          VARCHAR(20),
+    Item_Weight               DECIMAL(10,2),
+    Item_Visibility           DECIMAL(10,4),
+    Item_MRP                  DECIMAL(10,2),
+
+    -- Outlet Details
+    Outlet_Identifier         VARCHAR(20),
+    Outlet_Type               VARCHAR(50),
+    Outlet_Size               VARCHAR(20),
+    Outlet_Location_Type      VARCHAR(20),
+    Outlet_Establishment_Year INT,
+
+    -- Sales
+    Total_Sales               DECIMAL(10,2),
+    Rating                    DECIMAL(3,1)
+);
